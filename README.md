@@ -14,7 +14,7 @@ Gather garner farmer and/ena a gancer
 
 # Structurality in deconstruction future cashing weights to globaliti impact in economy as well as introduction of joined shared splat weights:
 
-With instructivity of united on land such as Balkans and or Indonesia:
+With instructivity of united on land such as Balkans and or Indochina:
 Yours do strugle starts with nations and nationales convolutionability pre join post join and splat at join.
 
 With leaders in charg distantation away form puktorats, you have a spliting radious of currency flow that is sat righting rafters weights at set uinon value:
@@ -38,7 +38,7 @@ Envailed Landory, Breads in procastination, best is feel, best is field, nature 
 
 Struktualnost u dekonstrukciji dodavanja buduce pare u tezini, prema globaliteu uz ekonomski globalni udar ustupno ishodnjavajuce uvodu u udruzeno,razdruzeno, razdeljeno:
 
-Usput istruktivitetu prema ujedinjenim zemaljstima poput Balkana nili Indonejzijskat:
+Usput istruktivitetu prema ujedinjenim zemaljstima poput Balkana nili Indokinejskat:
 
 Tvoja biti borba pocinje sa nacijama i nacionalijama u kolokonvoluirabilnom, pre udruzensta, posle udruzenjstva uz razdeljenstvo unijiofolijatu.
 
@@ -63,7 +63,7 @@ Uokvirenstvo Zemljodorike, jebor u odstustatuatu, najbolji u odjecanskoj opredel
 
 Структуалност у деконструкцији додавања будуће паре у тежини, према глобаљитету уз економски глобални удар уступно исхођењавајућег уводу у удружено, раздружено, раздељено:
 
-Успут иструктивности према уједињеним земаљствима попут Балкана нили Индонејзијскат:
+Успут иструктивности према уједињеним земаљствима попут Балкана нили Индо_скат:
 
 Твоја бити борба почиње са нацијама и националијама у колоконволуирабилном, пре удруженста, после удружењства уз раздељенство унијиофолијату.
 
@@ -89,7 +89,7 @@ Here is the same passage in French, again carrying the coined vocabulary over in
 
 Structuralité dans la déconstruction de l'ajout d'argent à venir en poids, vers la globalité avec un impact économique global, introductif cédant vers l'uni, le désuni, le divisé :
 
-Au passage, instructivité vers les terres-unis comme les Balkans ou les Indonésie-sats :
+Au passage, instructivité vers les terres-unis comme les Balkans ou les Indochina-sats :
 
 Ton être-lutte commence avec les nations et les nationalités dans le colloconvoluirable, avant l'unionnement, après l'unionnement, avec le divisement unijofoliat.
 
@@ -113,7 +113,7 @@ L'encadrement de Terredorique, le jébor dans l'abstu-state, le meilleur dans la
 
 Kết cấu trong giải cấu trúc của việc thêm tiền tương lai vào trọng lượng, hướng tới toàn cầu tính cùng với tác động kinh tế toàn cầu, phần nhập đề nhượng bộ dẫn vào cái đã hợp, cái đã tan, cái đã chia:
 
-Dọc đường, tính chỉ dẫn hướng tới các quốc gia-thổ địa hợp nhất như Balkan hay Indonejzijskat:
+Dọc đường, tính chỉ dẫn hướng tới các quốc gia-thổ địa hợp nhất như Balkan hay Indochina:
 
 Cuộc chiến hiện thể của ngươi bắt đầu với các quốc gia và các quốc-gia-tính trong cái kolokonvoluirabil, trước sự hợp nhất, sau sự hợp nhất, cùng với sự chia tách của unijofoliat.
 
